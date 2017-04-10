@@ -1,0 +1,1 @@
+[Blog](https://chrischan.rocks)
